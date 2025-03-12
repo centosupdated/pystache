@@ -1,6 +1,6 @@
 Name:           pystache
 Version:        0.6.7
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Mustache for Python
 
 License:        MIT
@@ -35,7 +35,7 @@ As ctemplates says, "It emphasizes separating logic from presentation: it is
 impossible to embed application logic in this template language."
 
 %prep
-%autosetup -n %{name}-%{version} -S git
+%autosetup -n %{name}-%{version}
 
 %generate_buildrequires
 %pyproject_buildrequires
@@ -53,6 +53,9 @@ impossible to embed application logic in this template language."
 %{_bindir}/pystache-test
 
 %changelog
+* Wed Mar 12 2025 Joel Capitao <jcapitao@redhat.com> - 0.6.7-2
+- Fix metadata
+
 * Wed Mar 12 2025 Joel Capitao <jcapitao@redhat.com> - 0.6.7-1
 - Update to 0.6.7
 
